@@ -1868,7 +1868,7 @@ def llm_prompt(*params):
             print(f'[llm_prompt] >> got response != 200 ... stopping image ...')
             logging.info(f'[llm_prompt] >> got response != 200 ... stopping image ...')
             container_image_stop_response = requests.post(BACKEND_URL, json={
-                "method":"stop",
+                "method":"restart",
                 "model":"container_image"
             }, timeout=60)
             print(f'[llm_prompt] >> container_image_stop_response: {container_image_stop_response}')
@@ -1877,7 +1877,7 @@ def llm_prompt(*params):
             print(f'[llm_prompt] >> got response != 200 ... stopping video ...')
             logging.info(f'[llm_prompt] >> got response != 200 ... stopping video ...')
             container_video_stop_response = requests.post(BACKEND_URL, json={
-                "method":"stop",
+                "method":"restart",
                 "model":"container_video"
             }, timeout=60)
             print(f'[llm_prompt] >> container_video_stop_response: {container_video_stop_response}')
@@ -1924,7 +1924,7 @@ def llm_prompt(*params):
                 print(f'[llm_prompt] >> got response != 200 ... stopping image ...')
                 logging.info(f'[llm_prompt] >> got response != 200 ... stopping image ...')
                 container_image_stop_response = requests.post(BACKEND_URL, json={
-                    "method":"stop",
+                    "method":"restart",
                     "model":"container_image"
                 }, timeout=60)
                 print(f'[llm_prompt] >> container_image_stop_response: {container_image_stop_response}')
@@ -1933,7 +1933,7 @@ def llm_prompt(*params):
                 print(f'[llm_prompt] >> got response != 200 ... stopping video ...')
                 logging.info(f'[llm_prompt] >> got response != 200 ... stopping video ...')
                 container_video_stop_response = requests.post(BACKEND_URL, json={
-                    "method":"stop",
+                    "method":"restart",
                     "model":"container_video"
                 }, timeout=60)
                 print(f'[llm_prompt] >> container_video_stop_response: {container_video_stop_response}')

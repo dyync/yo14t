@@ -724,6 +724,11 @@ async def fndocker(request: Request):
             req_container.start()
             return JSONResponse({"result": 200})
 
+        if req_data["method"] == "restart":
+            req_container = client.containers.get(req_data["model"])
+            req_container.restart()
+            return JSONResponse({"result": 200})
+
         if req_data["method"] == "load":
             try:
                 print(f' * ! * ! * trying to load ....  0 ')
